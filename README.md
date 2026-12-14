@@ -4,9 +4,9 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=640&lines=Construo+ferramentas+que+resolvem+problemas+reais;T%C3%A1+Seguro%3F+%E2%80%94+detector+de+golpes+para+idosos+%F0%9F%9B%A1%EF%B8%8F;ESP32+%2B+Telegram+%E2%9C%85;PDV+%2B+Electron+%2B+SQLite+%E2%9C%85;Sistemas+PHP+para+neg%C3%B3cios+locais+%E2%9C%85)](https://bazzuka-root.github.io/portfolio-bazzuka/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=640&lines=Construo+ferramentas+que+resolvem+problemas+reais;T%C3%A1+Seguro%3F+%E2%80%94+detector+de+golpes+para+idosos+%F0%9F%9B%A1%EF%B8%8F;ESP32+%2B+Telegram+%E2%9C%85;PDV+%2B+Electron+%2B+SQLite+%E2%9C%85;Sistemas+PHP+para+neg%C3%B3cios+locais+%E2%9C%85)](https://bzk-coder.github.io/portfolio-bazzuka/)
 
-<a href="https://bazzuka-root.github.io/portfolio-bazzuka/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"/></a>
+<a href="https://bzk-coder.github.io/portfolio-bazzuka/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"/></a>
 <a href="https://wa.me/5544920072871"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 <a href="mailto:maiconluisbraga98@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 
@@ -24,7 +24,7 @@
 <table align="center"><tr><td align="center" width="900">
 <h3>✨ Super Central Public</h3>
 <p>Catálogo público de ferramentas e integrações MCP da Super Central, sem controle de computador local.</p>
-<p><a href="https://github.com/BAZZUKA-ROOT/super-central-public"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p>
+<p><a href="https://github.com/BZK-Coder/super-central-public"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p>
 <p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/> <img alt="Criado no GitHub em 14/11/2026" src="https://img.shields.io/badge/Criado_em-14%2F11%2F2026-292438?style=flat&amp;logo=github&amp;logoColor=white"/></p>
 </td></tr></table>
 <!-- ULTIMO:FIM -->
@@ -38,21 +38,21 @@
 
 <table align="center" width="100%">
 <tr><td align="center" valign="top" width="50%"><h3>🌐 Portfólio</h3></td><td align="center" valign="top" width="50%"><h3>💳 Simulador Maquininha</h3></td></tr>
-<tr><td align="center" valign="top" width="50%"><p><a href="https://github.com/BAZZUKA-ROOT/portfolio-bazzuka"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a> <a href="https://bazzuka-root.github.io/portfolio-bazzuka/"><img src="https://img.shields.io/badge/Abrir_demo-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demo"/></a></p></td><td align="center" valign="top" width="50%"><p><a href="https://github.com/BAZZUKA-ROOT/simulador-maquininha"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a> <a href="https://bazzuka-root.github.io/simulador-maquininha/"><img src="https://img.shields.io/badge/Abrir_demo-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demo"/></a></p></td></tr>
+<tr><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/portfolio-bazzuka"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a> <a href="https://bzk-coder.github.io/portfolio-bazzuka/"><img src="https://img.shields.io/badge/Abrir_demo-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demo"/></a></p></td><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/simulador-maquininha"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a> <a href="https://bzk-coder.github.io/simulador-maquininha/"><img src="https://img.shields.io/badge/Abrir_demo-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demo"/></a></p></td></tr>
 <tr><td align="center" valign="top" width="50%"><p>Portfólio full-stack de projetos com Three.js, animações GSAP e layout responsivo.</p></td><td align="center" valign="top" width="50%"><p>Simulador web de terminal de pagamento para demonstrações de UX com interface mobile-first.</p></td></tr>
 <tr><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP"/></p></td><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML"/></p></td></tr>
 </table>
 
 <table align="center" width="100%">
 <tr><td align="center" valign="top" width="50%"><h3>🚀 Turbosaas Rebuild</h3></td><td align="center" valign="top" width="50%"><h3>🧾 Maquininha Web Php</h3></td></tr>
-<tr><td align="center" valign="top" width="50%"><p><a href="https://github.com/BAZZUKA-ROOT/turbosaas-rebuild"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p></td><td align="center" valign="top" width="50%"><p><a href="https://github.com/BAZZUKA-ROOT/maquininha-web-php"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p></td></tr>
+<tr><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/turbosaas-rebuild"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p></td><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/maquininha-web-php"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p></td></tr>
 <tr><td align="center" valign="top" width="50%"><p>Protótipo de landing page e dashboard SaaS de IA com React, catálogo e fluxo de checkout.</p></td><td align="center" valign="top" width="50%"><p>Sistema PHP de pagamentos web com Mercado Pago, PIX, cartão, webhooks e painel administrativo.</p></td></tr>
 <tr><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/></p></td><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP"/></p></td></tr>
 </table>
 
 <table align="center" width="100%">
 <tr><td align="center" valign="top" width="50%"><h3>📊 VoteMais Leads</h3></td><td align="center" valign="top" width="50%"><h3>💻 Epic Automation</h3></td></tr>
-<tr><td align="center" valign="top" width="50%"><p><a href="https://github.com/BAZZUKA-ROOT/votemais-leads"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p></td><td align="center" valign="top" width="50%"><p><a href="https://github.com/BAZZUKA-ROOT/epic-automation"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p></td></tr>
+<tr><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/votemais-leads"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p></td><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/epic-automation"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p></td></tr>
 <tr><td align="center" valign="top" width="50%"><p>Ferramenta de prospecção de organizadores de concursos e eventos para a plataforma VoteMais.</p></td><td align="center" valign="top" width="50%"><p>Scripts Python para automatizar o resgate de jogos gratuitos na Epic Games Store.</p></td></tr>
 <tr><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/></p></td><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/></p></td></tr>
 </table>
@@ -65,12 +65,12 @@
 <!-- RECENTES:INICIO -->
 | Projeto | O que faz | Linguagem | Criado no GitHub | Links |
 |---|---|:---:|:---:|:---:|
-| **[Super Central Public](https://github.com/BAZZUKA-ROOT/super-central-public)** | Catálogo público de ferramentas e integrações MCP da Super Central, sem controle de computador local. | <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/> | 14/11/2026 | <a href="https://github.com/BAZZUKA-ROOT/super-central-public">código</a> |
-| **[Produção de Vídeos](https://github.com/BAZZUKA-ROOT/producao-de-video)** | Plataforma de produção de vídeos promocionais com IA e ferramentas open source para empresas. | <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/> | 03/11/2026 | <a href="https://github.com/BAZZUKA-ROOT/producao-de-video">código</a> |
-| **[VoteMais Leads](https://github.com/BAZZUKA-ROOT/votemais-leads)** | Ferramenta de prospecção de organizadores de concursos e eventos para a plataforma VoteMais. | <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/> | 03/11/2026 | <a href="https://github.com/BAZZUKA-ROOT/votemais-leads">código</a> |
-| **[Caren Bragagnollo](https://github.com/BAZZUKA-ROOT/caren-bragagnollo)** | Site de agendamento e painel de gestão para estética facial, com Supabase e GitHub Pages. | <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML"/> | 02/11/2026 | <a href="https://github.com/BAZZUKA-ROOT/caren-bragagnollo">código</a> · <a href="https://bazzuka-root.github.io/caren-bragagnollo/">demo</a> |
-| **[Tá Seguro?](https://github.com/BAZZUKA-ROOT/ta-seguro)** | 🛡️ Detector de golpes para idosos: cole a mensagem ou o print e descubra se é golpe. Roda 100% no celular | <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/> | 27/10/2026 | <a href="https://github.com/BAZZUKA-ROOT/ta-seguro">código</a> · <a href="https://bazzuka-root.github.io/ta-seguro/">demo</a> |
-| **[Impulso](https://github.com/BAZZUKA-ROOT/impulso)** | 📣 Gera posts com IA (imagem + legenda) nas cores da sua marca e agenda no Instagram e Facebook | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/> | 26/10/2026 | <a href="https://github.com/BAZZUKA-ROOT/impulso">código</a> |
+| **[Super Central Public](https://github.com/BZK-Coder/super-central-public)** | Catálogo público de ferramentas e integrações MCP da Super Central, sem controle de computador local. | <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/> | 14/11/2026 | <a href="https://github.com/BZK-Coder/super-central-public">código</a> |
+| **[Produção de Vídeos](https://github.com/BZK-Coder/producao-de-video)** | Plataforma de produção de vídeos promocionais com IA e ferramentas open source para empresas. | <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/> | 03/11/2026 | <a href="https://github.com/BZK-Coder/producao-de-video">código</a> |
+| **[VoteMais Leads](https://github.com/BZK-Coder/votemais-leads)** | Ferramenta de prospecção de organizadores de concursos e eventos para a plataforma VoteMais. | <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/> | 03/11/2026 | <a href="https://github.com/BZK-Coder/votemais-leads">código</a> |
+| **[Caren Bragagnollo](https://github.com/BZK-Coder/caren-bragagnollo)** | Site de agendamento e painel de gestão para estética facial, com Supabase e GitHub Pages. | <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML"/> | 02/11/2026 | <a href="https://github.com/BZK-Coder/caren-bragagnollo">código</a> · <a href="https://bzk-coder.github.io/caren-bragagnollo/">demo</a> |
+| **[Tá Seguro?](https://github.com/BZK-Coder/ta-seguro)** | 🛡️ Detector de golpes para idosos: cole a mensagem ou o print e descubra se é golpe. Roda 100% no celular | <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/> | 27/10/2026 | <a href="https://github.com/BZK-Coder/ta-seguro">código</a> · <a href="https://bzk-coder.github.io/ta-seguro/">demo</a> |
+| **[Impulso](https://github.com/BZK-Coder/impulso)** | 📣 Gera posts com IA (imagem + legenda) nas cores da sua marca e agenda no Instagram e Facebook | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/> | 26/10/2026 | <a href="https://github.com/BZK-Coder/impulso">código</a> |
 <!-- RECENTES:FIM -->
 
 <p align="right"><sub>🤖 Esta seção e o “Último lançamento” se atualizam sozinhos a cada 2 horas.</sub></p>
@@ -109,12 +109,12 @@
 
 </div>
 
-<p align="center"><sub>Sincronizado com a seção Minha Stack do <a href="https://bazzuka-root.github.io/portfolio-bazzuka/">portfólio</a>.</sub></p>
+<p align="center"><sub>Sincronizado com a seção Minha Stack do <a href="https://bzk-coder.github.io/portfolio-bazzuka/">portfólio</a>.</sub></p>
 
 ---
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=BAZZUKA-ROOT&color=7c3aed&style=flat-square&label=visitas" alt="Visitas"/>
+<img src="https://komarev.com/ghpvc/?username=BZK-Coder&color=7c3aed&style=flat-square&label=visitas" alt="Visitas"/>
 
 *"Código que resolve problema real vale mais que código perfeito no papel."*
 

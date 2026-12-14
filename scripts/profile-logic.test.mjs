@@ -16,14 +16,14 @@ const day = '2026-11-16T19:50:56Z';
 
 test('exclui perfil e repositórios QA das vitrines, mas contabiliza os públicos', () => {
   const inputs = [
-    example('BAZZUKA-ROOT', day),
+    example('BZK-Coder', day),
     example('qa-gestor-projetos-20261116', day),
     example('newest-real', '2026-11-14T15:56:46Z'),
     example('old', '2026-11-03T20:04:30Z'),
     example('private', day, 0, {private:true}),
     example('forked', day, 0, {fork:true})
   ];
-  const data = repositoriesForProfile(inputs, {usuario:'BAZZUKA-ROOT',ocultar:[]});
+  const data = repositoriesForProfile(inputs, {usuario:'BZK-Coder',ocultar:[]});
   assert.equal(data.publicRepos.length, 4);
   assert.deepEqual(data.showcased.map(x=>x.name), ['newest-real','old']);
 });

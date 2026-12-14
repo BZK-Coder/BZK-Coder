@@ -18,7 +18,7 @@ const DRY = process.env.PROFILE_DRY_RUN === '1';
 const headers = {
   Authorization: 'Bearer ' + TOKEN,
   Accept: 'application/vnd.github+json',
-  'User-Agent': 'BAZZUKA-ROOT-profile-updater',
+  'User-Agent': 'BZK-Coder-profile-updater',
   'X-GitHub-Api-Version': '2022-11-28'
 };
 const escape = value => String(value ?? '')
@@ -394,7 +394,7 @@ function stackBadge(name) {
 const stackBlock = '<div align="center">\n\n' +
   stack.map(stackBadge).join('\n') + '\n\n</div>\n\n' +
   '<p align="center"><sub>Sincronizado com a seção Minha Stack do ' +
-  '<a href="https://bazzuka-root.github.io/portfolio-bazzuka/">portfólio</a>.</sub></p>';
+  '<a href="https://bzk-coder.github.io/portfolio-bazzuka/">portfólio</a>.</sub></p>';
 
 function replaceMarked(src, marker, content) {
   const start = '<!-- ' + marker + ':INICIO -->';
