@@ -22,10 +22,10 @@
 
 <!-- ULTIMO:INICIO -->
 <table align="center"><tr><td align="center" width="900">
-<h3>✨ Portfólio</h3>
-<p>Portfolio full-stack: Three.js, GSAP e layout responsivo</p>
-<p><a href="https://github.com/BZK-Coder/portfolio-bazzuka"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a> <a href="https://bzk-coder.github.io/portfolio-bazzuka/"><img src="https://img.shields.io/badge/Abrir_demo-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demo"/></a></p>
-<p align="center"><img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP"/> <img alt="Criado no GitHub em 14/12/2026" src="https://img.shields.io/badge/Criado_em-14%2F12%2F2026-292438?style=flat&amp;logo=github&amp;logoColor=white"/></p>
+<h3>✨ Impulso</h3>
+<p>📣 Gera posts com IA (imagem + legenda) nas cores da sua marca e agenda no Instagram e Facebook</p>
+<p><a href="https://github.com/BZK-Coder/impulso"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p>
+<p align="center"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/> <img alt="Criado no GitHub em 14/12/2026" src="https://img.shields.io/badge/Criado_em-14%2F12%2F2026-292438?style=flat&amp;logo=github&amp;logoColor=white"/></p>
 </td></tr></table>
 <!-- ULTIMO:FIM -->
 
@@ -37,10 +37,24 @@
 <p align="center"><sub>Seleção semanal de projetos públicos · atualiza toda segunda-feira · semana de 14/12/2026</sub></p>
 
 <table align="center" width="100%">
-<tr><td align="center" valign="top" width="50%"><h3>🌐 Portfólio</h3></td><td align="center" valign="top" width="50%">&nbsp;</td></tr>
-<tr><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/portfolio-bazzuka"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a> <a href="https://bzk-coder.github.io/portfolio-bazzuka/"><img src="https://img.shields.io/badge/Abrir_demo-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demo"/></a></p></td><td align="center" valign="top" width="50%">&nbsp;</td></tr>
-<tr><td align="center" valign="top" width="50%"><p>Portfolio full-stack: Three.js, GSAP e layout responsivo</p></td><td align="center" valign="top" width="50%">&nbsp;</td></tr>
-<tr><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP"/></p></td><td align="center" valign="top" width="50%">&nbsp;</td></tr>
+<tr><td align="center" valign="top" width="50%"><h3>💻 Comparou</h3></td><td align="center" valign="top" width="50%"><h3>🌐 Portfólio</h3></td></tr>
+<tr><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/comparou"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p></td><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/portfolio-bazzuka"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a> <a href="https://bzk-coder.github.io/portfolio-bazzuka/"><img src="https://img.shields.io/badge/Abrir_demo-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demo"/></a></p></td></tr>
+<tr><td align="center" valign="top" width="50%"><p>🔎 Comparador de preços multi-loja com radar diário, histórico e alerta quando o preço cai</p></td><td align="center" valign="top" width="50%"><p>Portfolio full-stack: Three.js, GSAP e layout responsivo</p></td></tr>
+<tr><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/></p></td><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP"/></p></td></tr>
+</table>
+
+<table align="center" width="100%">
+<tr><td align="center" valign="top" width="50%"><h3>💻 Epic Automation</h3></td><td align="center" valign="top" width="50%"><h3>🧠 Impulso</h3></td></tr>
+<tr><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/epic-automation"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p></td><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/impulso"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p></td></tr>
+<tr><td align="center" valign="top" width="50%"><p>Scripts Python para automatizar o resgate de jogos gratuitos na Epic Games Store.</p></td><td align="center" valign="top" width="50%"><p>📣 Gera posts com IA (imagem + legenda) nas cores da sua marca e agenda no Instagram e Facebook</p></td></tr>
+<tr><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/></p></td><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/></p></td></tr>
+</table>
+
+<table align="center" width="100%">
+<tr><td align="center" valign="top" width="50%"><h3>📡 Claude Monitor</h3></td><td align="center" valign="top" width="50%"><h3>🧹 Limpador Automatico Windows</h3></td></tr>
+<tr><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/claude-monitor"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p></td><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/limpador-automatico-windows"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p></td></tr>
+<tr><td align="center" valign="top" width="50%"><p>Painel de monitoramento de uso da API Anthropic, com alertas pelo Telegram e dashboard web.</p></td><td align="center" valign="top" width="50%"><p>Utilitario Python para limpeza de arquivos temporarios e organizacao de downloads no Windows.</p></td></tr>
+<tr><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/></p></td><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/></p></td></tr>
 </table>
 <!-- DESTAQUES:FIM -->
 
@@ -51,7 +65,12 @@
 <!-- RECENTES:INICIO -->
 | Projeto | O que faz | Linguagem | Criado no GitHub | Links |
 |---|---|:---:|:---:|:---:|
-| **[Portfólio](https://github.com/BZK-Coder/portfolio-bazzuka)** | Portfolio full-stack: Three.js, GSAP e layout responsivo | <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP"/> | 14/12/2026 | <a href="https://github.com/BZK-Coder/portfolio-bazzuka">código</a> · <a href="https://bzk-coder.github.io/portfolio-bazzuka/">demo</a> |
+| **[Impulso](https://github.com/BZK-Coder/impulso)** | 📣 Gera posts com IA (imagem + legenda) nas cores da sua marca e agenda no Instagram e Facebook | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/> | 14/12/2026 | <a href="https://github.com/BZK-Coder/impulso">código</a> |
+| **[Epic Automation](https://github.com/BZK-Coder/epic-automation)** | Scripts Python para automatizar o resgate de jogos gratuitos na Epic Games Store. | <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/> | 14/12/2026 | <a href="https://github.com/BZK-Coder/epic-automation">código</a> |
+| **[Comparou](https://github.com/BZK-Coder/comparou)** | 🔎 Comparador de preços multi-loja com radar diário, histórico e alerta quando o preço cai | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/> | 14/12/2026 | <a href="https://github.com/BZK-Coder/comparou">código</a> |
+| **[Claude Monitor](https://github.com/BZK-Coder/claude-monitor)** | Painel de monitoramento de uso da API Anthropic, com alertas pelo Telegram e dashboard web. | <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/> | 14/12/2026 | <a href="https://github.com/BZK-Coder/claude-monitor">código</a> |
+| **[CheckSafe PHP](https://github.com/BZK-Coder/checksafe-php)** | Verificador de seguranca para checkouts em PHP, com deteccao de fraudes e alertas pelo Telegram. | <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP"/> | 14/12/2026 | <a href="https://github.com/BZK-Coder/checksafe-php">código</a> |
+| **[Casinopearls Clone](https://github.com/BZK-Coder/casinopearls-clone)** | Prototipo de interface de plataforma de cassino com Next.js e TypeScript para estudo de UX/UI. | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/> | 14/12/2026 | <a href="https://github.com/BZK-Coder/casinopearls-clone">código</a> |
 <!-- RECENTES:FIM -->
 
 <p align="right"><sub>🤖 Esta seção e o “Último lançamento” se atualizam sozinhos a cada 2 horas.</sub></p>
@@ -61,10 +80,10 @@
 ## 📊 Números
 
 <div align="center">
-<img src="assets/numeros.svg?v=581934cd887b" alt="Números reais do GitHub" width="48%"/>
-<img src="assets/linguagens.svg?v=d5e73557fd8d" alt="Linguagens por bytes de código" width="48%"/>
+<img src="assets/numeros.svg?v=93c7608dee22" alt="Números reais do GitHub" width="48%"/>
+<img src="assets/linguagens.svg?v=05b5f7d399d2" alt="Linguagens por bytes de código" width="48%"/>
 
-<img src="assets/sequencia.svg?v=3de2852e9178" alt="Sequências calculadas pelas contribuições oficiais" width="95%"/>
+<img src="assets/sequencia.svg?v=7fc5dda825a0" alt="Sequências calculadas pelas contribuições oficiais" width="95%"/>
 </div>
 
 <p align="center"><sub>Fonte: GitHub API/GraphQL. Contribuições dos últimos 12 meses; linguagens em bytes de código dos projetos públicos. Atualização agendada a cada 2 horas.</sub></p>
