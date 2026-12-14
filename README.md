@@ -22,10 +22,10 @@
 
 <!-- ULTIMO:INICIO -->
 <table align="center"><tr><td align="center" width="900">
-<h3>✨ Super Central Public</h3>
-<p>Catálogo público de ferramentas e integrações MCP da Super Central, sem controle de computador local.</p>
-<p><a href="https://github.com/BZK-Coder/super-central-public"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p>
-<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/> <img alt="Criado no GitHub em 14/11/2026" src="https://img.shields.io/badge/Criado_em-14%2F11%2F2026-292438?style=flat&amp;logo=github&amp;logoColor=white"/></p>
+<h3>✨ Portfólio</h3>
+<p>Portfolio full-stack: Three.js, GSAP e layout responsivo</p>
+<p><a href="https://github.com/BZK-Coder/portfolio-bazzuka"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a> <a href="https://bzk-coder.github.io/portfolio-bazzuka/"><img src="https://img.shields.io/badge/Abrir_demo-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demo"/></a></p>
+<p align="center"><img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP"/> <img alt="Criado no GitHub em 14/12/2026" src="https://img.shields.io/badge/Criado_em-14%2F12%2F2026-292438?style=flat&amp;logo=github&amp;logoColor=white"/></p>
 </td></tr></table>
 <!-- ULTIMO:FIM -->
 
@@ -34,27 +34,13 @@
 ## 🚀 Projetos em destaque
 
 <!-- DESTAQUES:INICIO -->
-<p align="center"><sub>Seleção semanal de projetos públicos · atualiza toda segunda-feira · semana de 16/11/2026</sub></p>
+<p align="center"><sub>Seleção semanal de projetos públicos · atualiza toda segunda-feira · semana de 14/12/2026</sub></p>
 
 <table align="center" width="100%">
-<tr><td align="center" valign="top" width="50%"><h3>🌐 Portfólio</h3></td><td align="center" valign="top" width="50%"><h3>💳 Simulador Maquininha</h3></td></tr>
-<tr><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/portfolio-bazzuka"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a> <a href="https://bzk-coder.github.io/portfolio-bazzuka/"><img src="https://img.shields.io/badge/Abrir_demo-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demo"/></a></p></td><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/simulador-maquininha"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a> <a href="https://bzk-coder.github.io/simulador-maquininha/"><img src="https://img.shields.io/badge/Abrir_demo-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demo"/></a></p></td></tr>
-<tr><td align="center" valign="top" width="50%"><p>Portfólio full-stack de projetos com Three.js, animações GSAP e layout responsivo.</p></td><td align="center" valign="top" width="50%"><p>Simulador web de terminal de pagamento para demonstrações de UX com interface mobile-first.</p></td></tr>
-<tr><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP"/></p></td><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML"/></p></td></tr>
-</table>
-
-<table align="center" width="100%">
-<tr><td align="center" valign="top" width="50%"><h3>🚀 Turbosaas Rebuild</h3></td><td align="center" valign="top" width="50%"><h3>🧾 Maquininha Web Php</h3></td></tr>
-<tr><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/turbosaas-rebuild"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p></td><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/maquininha-web-php"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p></td></tr>
-<tr><td align="center" valign="top" width="50%"><p>Protótipo de landing page e dashboard SaaS de IA com React, catálogo e fluxo de checkout.</p></td><td align="center" valign="top" width="50%"><p>Sistema PHP de pagamentos web com Mercado Pago, PIX, cartão, webhooks e painel administrativo.</p></td></tr>
-<tr><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/></p></td><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP"/></p></td></tr>
-</table>
-
-<table align="center" width="100%">
-<tr><td align="center" valign="top" width="50%"><h3>📊 VoteMais Leads</h3></td><td align="center" valign="top" width="50%"><h3>💻 Epic Automation</h3></td></tr>
-<tr><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/votemais-leads"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p></td><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/epic-automation"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a></p></td></tr>
-<tr><td align="center" valign="top" width="50%"><p>Ferramenta de prospecção de organizadores de concursos e eventos para a plataforma VoteMais.</p></td><td align="center" valign="top" width="50%"><p>Scripts Python para automatizar o resgate de jogos gratuitos na Epic Games Store.</p></td></tr>
-<tr><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/></p></td><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/></p></td></tr>
+<tr><td align="center" valign="top" width="50%"><h3>🌐 Portfólio</h3></td><td align="center" valign="top" width="50%">&nbsp;</td></tr>
+<tr><td align="center" valign="top" width="50%"><p><a href="https://github.com/BZK-Coder/portfolio-bazzuka"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a> <a href="https://bzk-coder.github.io/portfolio-bazzuka/"><img src="https://img.shields.io/badge/Abrir_demo-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demo"/></a></p></td><td align="center" valign="top" width="50%">&nbsp;</td></tr>
+<tr><td align="center" valign="top" width="50%"><p>Portfolio full-stack: Three.js, GSAP e layout responsivo</p></td><td align="center" valign="top" width="50%">&nbsp;</td></tr>
+<tr><td align="center" valign="top" width="50%"><p><img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP"/></p></td><td align="center" valign="top" width="50%">&nbsp;</td></tr>
 </table>
 <!-- DESTAQUES:FIM -->
 
@@ -65,12 +51,7 @@
 <!-- RECENTES:INICIO -->
 | Projeto | O que faz | Linguagem | Criado no GitHub | Links |
 |---|---|:---:|:---:|:---:|
-| **[Super Central Public](https://github.com/BZK-Coder/super-central-public)** | Catálogo público de ferramentas e integrações MCP da Super Central, sem controle de computador local. | <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/> | 14/11/2026 | <a href="https://github.com/BZK-Coder/super-central-public">código</a> |
-| **[Produção de Vídeos](https://github.com/BZK-Coder/producao-de-video)** | Plataforma de produção de vídeos promocionais com IA e ferramentas open source para empresas. | <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/> | 03/11/2026 | <a href="https://github.com/BZK-Coder/producao-de-video">código</a> |
-| **[VoteMais Leads](https://github.com/BZK-Coder/votemais-leads)** | Ferramenta de prospecção de organizadores de concursos e eventos para a plataforma VoteMais. | <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/> | 03/11/2026 | <a href="https://github.com/BZK-Coder/votemais-leads">código</a> |
-| **[Caren Bragagnollo](https://github.com/BZK-Coder/caren-bragagnollo)** | Site de agendamento e painel de gestão para estética facial, com Supabase e GitHub Pages. | <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML"/> | 02/11/2026 | <a href="https://github.com/BZK-Coder/caren-bragagnollo">código</a> · <a href="https://bzk-coder.github.io/caren-bragagnollo/">demo</a> |
-| **[Tá Seguro?](https://github.com/BZK-Coder/ta-seguro)** | 🛡️ Detector de golpes para idosos: cole a mensagem ou o print e descubra se é golpe. Roda 100% no celular | <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/> | 27/10/2026 | <a href="https://github.com/BZK-Coder/ta-seguro">código</a> · <a href="https://bzk-coder.github.io/ta-seguro/">demo</a> |
-| **[Impulso](https://github.com/BZK-Coder/impulso)** | 📣 Gera posts com IA (imagem + legenda) nas cores da sua marca e agenda no Instagram e Facebook | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/> | 26/10/2026 | <a href="https://github.com/BZK-Coder/impulso">código</a> |
+| **[Portfólio](https://github.com/BZK-Coder/portfolio-bazzuka)** | Portfolio full-stack: Three.js, GSAP e layout responsivo | <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP"/> | 14/12/2026 | <a href="https://github.com/BZK-Coder/portfolio-bazzuka">código</a> · <a href="https://bzk-coder.github.io/portfolio-bazzuka/">demo</a> |
 <!-- RECENTES:FIM -->
 
 <p align="right"><sub>🤖 Esta seção e o “Último lançamento” se atualizam sozinhos a cada 2 horas.</sub></p>
@@ -80,10 +61,10 @@
 ## 📊 Números
 
 <div align="center">
-<img src="assets/numeros.svg?v=b65c85fb7953" alt="Números reais do GitHub" width="48%"/>
-<img src="assets/linguagens.svg?v=cabf11385d1c" alt="Linguagens por bytes de código" width="48%"/>
+<img src="assets/numeros.svg?v=581934cd887b" alt="Números reais do GitHub" width="48%"/>
+<img src="assets/linguagens.svg?v=d5e73557fd8d" alt="Linguagens por bytes de código" width="48%"/>
 
-<img src="assets/sequencia.svg?v=19f30693141f" alt="Sequências calculadas pelas contribuições oficiais" width="95%"/>
+<img src="assets/sequencia.svg?v=3de2852e9178" alt="Sequências calculadas pelas contribuições oficiais" width="95%"/>
 </div>
 
 <p align="center"><sub>Fonte: GitHub API/GraphQL. Contribuições dos últimos 12 meses; linguagens em bytes de código dos projetos públicos. Atualização agendada a cada 2 horas.</sub></p>
