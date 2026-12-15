@@ -22,10 +22,10 @@
 
 <!-- ULTIMO:INICIO -->
 <table align="center"><tr><td align="center" width="900">
-<h3>✨ Verificador Nota Fiscal</h3>
-<p>Ferramenta web para verificar autenticidade de notas fiscais e detectar indicios de fraude.</p>
-<p><a href="https://github.com/BZK-Coder/verificador-nota-fiscal"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a> <a href="https://bzk-coder.github.io/verificador-nota-fiscal/"><img src="https://img.shields.io/badge/Abrir_demo-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demo"/></a></p>
-<p align="center"><img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML"/> <img alt="Criado no GitHub em 14/12/2026" src="https://img.shields.io/badge/Criado_em-14%2F12%2F2026-292438?style=flat&amp;logo=github&amp;logoColor=white"/></p>
+<h3>✨ CantinaBea</h3>
+<p>Site e materiais da Cantina da Bea (Foz do Iguacu - PR) em 5 modelos de visual.</p>
+<p><a href="https://github.com/BZK-Coder/CantinaBea"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver código"/></a> <a href="https://bzk-coder.github.io/CantinaBea/"><img src="https://img.shields.io/badge/Abrir_demo-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir demo"/></a></p>
+<p align="center"><img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML"/> <img alt="Criado no GitHub em 15/12/2026" src="https://img.shields.io/badge/Criado_em-15%2F12%2F2026-292438?style=flat&amp;logo=github&amp;logoColor=white"/></p>
 </td></tr></table>
 <!-- ULTIMO:FIM -->
 
@@ -65,12 +65,12 @@
 <!-- RECENTES:INICIO -->
 | Projeto | O que faz | Linguagem | Criado no GitHub | Links |
 |---|---|:---:|:---:|:---:|
+| **[CantinaBea](https://github.com/BZK-Coder/CantinaBea)** | Site e materiais da Cantina da Bea (Foz do Iguacu - PR) em 5 modelos de visual. | <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML"/> | 15/12/2026 | <a href="https://github.com/BZK-Coder/CantinaBea">código</a> · <a href="https://bzk-coder.github.io/CantinaBea/">demo</a> |
 | **[Verificador Nota Fiscal](https://github.com/BZK-Coder/verificador-nota-fiscal)** | Ferramenta web para verificar autenticidade de notas fiscais e detectar indicios de fraude. | <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML"/> | 14/12/2026 | <a href="https://github.com/BZK-Coder/verificador-nota-fiscal">código</a> · <a href="https://bzk-coder.github.io/verificador-nota-fiscal/">demo</a> |
 | **[Veltora](https://github.com/BZK-Coder/veltora)** | Gerador de sites e CRM para prospeccao de negocios locais via WhatsApp. | <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML"/> | 14/12/2026 | <a href="https://github.com/BZK-Coder/veltora">código</a> |
 | **[Turbosaas Rebuild](https://github.com/BZK-Coder/turbosaas-rebuild)** | Prototipo de landing page e dashboard SaaS de IA com React, catalogo e fluxo de checkout. | <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/> | 14/12/2026 | <a href="https://github.com/BZK-Coder/turbosaas-rebuild">código</a> |
 | **[Tá Seguro?](https://github.com/BZK-Coder/ta-seguro)** | 🛡️ Detector de golpes para idosos: cole a mensagem ou o print e descubra se é golpe. Roda 100% no celular | <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/> | 14/12/2026 | <a href="https://github.com/BZK-Coder/ta-seguro">código</a> |
 | **[Site Restaurante Template](https://github.com/BZK-Coder/site-restaurante-template)** | Template HTML responsivo para restaurantes, com cardapio, galeria, modo escuro e WhatsApp. | <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML"/> | 14/12/2026 | <a href="https://github.com/BZK-Coder/site-restaurante-template">código</a> · <a href="https://bzk-coder.github.io/site-restaurante-template/">demo</a> |
-| **[Simulador Maquininha](https://github.com/BZK-Coder/simulador-maquininha)** | Simulador web de terminal de pagamento para demonstracoes de UX com interface mobile-first. | <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML"/> | 14/12/2026 | <a href="https://github.com/BZK-Coder/simulador-maquininha">código</a> · <a href="https://bzk-coder.github.io/simulador-maquininha/">demo</a> |
 <!-- RECENTES:FIM -->
 
 <p align="right"><sub>🤖 Esta seção e o “Último lançamento” se atualizam sozinhos a cada 2 horas.</sub></p>
@@ -80,10 +80,10 @@
 ## 📊 Números
 
 <div align="center">
-<img src="assets/numeros.svg?v=609bafba3bbe" alt="Números reais do GitHub" width="48%"/>
-<img src="assets/linguagens.svg?v=208933453a25" alt="Linguagens por bytes de código" width="48%"/>
+<img src="assets/numeros.svg?v=1ee8f4294712" alt="Números reais do GitHub" width="48%"/>
+<img src="assets/linguagens.svg?v=bd79c7268c94" alt="Linguagens por bytes de código" width="48%"/>
 
-<img src="assets/sequencia.svg?v=678ebc3b29b6" alt="Sequências calculadas pelas contribuições oficiais" width="95%"/>
+<img src="assets/sequencia.svg?v=4cc491608f0e" alt="Sequências calculadas pelas contribuições oficiais" width="95%"/>
 </div>
 
 <p align="center"><sub>Fonte: GitHub API/GraphQL. Contribuições dos últimos 12 meses; linguagens em bytes de código dos projetos públicos. Atualização agendada a cada 2 horas.</sub></p>
