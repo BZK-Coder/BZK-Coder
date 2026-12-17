@@ -83,7 +83,7 @@
 <img src="assets/numeros.svg?v=1ee8f4294712" alt="Números reais do GitHub" width="48%"/>
 <img src="assets/linguagens.svg?v=bd79c7268c94" alt="Linguagens por bytes de código" width="48%"/>
 
-<img src="assets/sequencia.svg?v=4cc491608f0e" alt="Sequências calculadas pelas contribuições oficiais" width="95%"/>
+<img src="assets/sequencia.svg?v=e74073841eb2" alt="Sequências calculadas pelas contribuições oficiais" width="95%"/>
 </div>
 
 <p align="center"><sub>Fonte: GitHub API/GraphQL. Contribuições dos últimos 12 meses; linguagens em bytes de código dos projetos públicos. Atualização agendada a cada 2 horas.</sub></p>
